@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main(){
+    int a,b,c,min;
+    printf("Enter the value of a:");
+    scanf("%d", &a);
+    printf("Enter the value of b:");
+    scanf("%d", &b);
+    printf("Enter the value of c:");
+    scanf("%d", &c);
+    min=(a<b)?((a<c)?:(a:c):(b<c)?b:c);
+    printf("The minimum number is %d\n",min);
+    return 0;
+}
